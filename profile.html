@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Me - Zach Aeon Zubiri</title>
+</head>
+<body>
+  <header>
+    <h1>Zach Aeon Zubiri</h1>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About me</h2>
+      <p>Hi, I'm Zach. I'm taking Web Systems and Technologies, and I'm learning to build web pages that everyone can use.</p>
+
+      <!-- Put your photo beside this file as photo.jpg, then make the alt text describe it -->
+      <img src="photo.jpg" alt="DESCRIBE WHAT YOUR PHOTO SHOWS" width="300">
+
+      <!-- Change these to things you really like -->
+      <h3>What I like</h3>
+      <ul>
+        <li>Building websites</li>
+        <li>Playing video games</li>
+        <li>Listening to music</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact me</h2>
+      <form>
+        <p>
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </p>
+        <p>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </p>
+        <fieldset>
+          <legend>Preferred contact</legend>
+          <input id="contact-email" type="radio" name="contact-method" value="email">
+          <label for="contact-email">Email</label>
+          <input id="contact-phone" type="radio" name="contact-method" value="phone">
+          <label for="contact-phone">Phone</label>
+        </fieldset>
+        <p>
+          <button type="submit">Send</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Zach Aeon Zubiri</p>
+  </footer>
+</body>
+</html>
